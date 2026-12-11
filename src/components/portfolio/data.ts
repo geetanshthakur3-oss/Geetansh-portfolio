@@ -59,34 +59,19 @@ export const SKILL_GROUPS = [
 
 export const PROJECTS = [
   {
-    title: "Student Record Management System",
+    title: "Library Management System",
     tech: "C++",
     highlight: "OOP + File Handling",
-    githubUrl: "https://github.com/geetanshthakur3-oss/student-record-managment-system",
+    githubUrl: "",
     description:
-      "A console-based student record management application built using Object-Oriented Programming and File Handling.",
+      "A console-based library management application built with Object-Oriented Programming and File Handling. It streamlines day-to-day library operations such as managing the book catalogue, issuing and returning books, and tracking member records — all persisted to file storage so no data is lost between sessions.",
     features: [
-      "CRUD operations",
-      "Add records",
-      "Search records",
-      "Update records",
-      "Delete records",
+      "Book catalogue management",
+      "Issue and return books",
+      "Member record management",
+      "Search books and members",
       "Persistent file storage",
-    ],
-  },
-  {
-    title: "Banking Management System",
-    tech: "C++",
-    highlight: "C++ + OOP + File Storage",
-    githubUrl: "https://github.com/geetanshthakur3-oss/Banking-mangment-system",
-    description:
-      "A menu-driven banking application demonstrating core programming, OOP and file-storage concepts.",
-    features: [
-      "Account creation",
-      "Deposit",
-      "Withdrawal",
       "Menu-driven interface",
-      "File-based storage",
     ],
   },
 ];

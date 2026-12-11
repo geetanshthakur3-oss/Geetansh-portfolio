@@ -157,7 +157,7 @@ export function Projects() {
         title="Projects"
         description="Console applications I built while learning C++, OOP and file handling."
       />
-      <div className="mt-12 grid gap-6 lg:grid-cols-2">
+      <div className="mx-auto max-w-2xl">
         {PROJECTS.map((project, i) => (
           <Reveal key={project.title} delay={i * 100}>
             <article className="surface-card flex h-full flex-col p-6 sm:p-7">
@@ -181,16 +181,29 @@ export function Projects() {
                 ))}
               </ul>
               <div className="mt-7 flex flex-wrap gap-3 pt-1">
-                <Button asChild variant="outline" size="sm">
-                  <a href={project.githubUrl} target="_blank" rel="noreferrer noopener">
-                    <Github className="size-4" /> GitHub
-                  </a>
-                </Button>
-                <Button asChild size="sm" className="bg-gradient-brand">
-                  <a href={project.githubUrl} target="_blank" rel="noreferrer noopener">
-                    <ExternalLink className="size-4" /> View Project
-                  </a>
-                </Button>
+                {project.githubUrl ? (
+                  <>
+                    <Button asChild variant="outline" size="sm">
+                      <a href={project.githubUrl} target="_blank" rel="noreferrer noopener">
+                        <Github className="size-4" /> GitHub
+                      </a>
+                    </Button>
+                    <Button asChild size="sm" className="bg-gradient-brand">
+                      <a href={project.githubUrl} target="_blank" rel="noreferrer noopener">
+                        <ExternalLink className="size-4" /> View Project
+                      </a>
+                    </Button>
+                  </>
+                ) : (
+                  <>
+                    <Button variant="outline" size="sm" disabled title="Repository link coming soon">
+                      <Github className="size-4" /> GitHub
+                    </Button>
+                    <Button size="sm" disabled title="Project link coming soon">
+                      <ExternalLink className="size-4" /> View Project
+                    </Button>
+                  </>
+                )}
               </div>
             </article>
           </Reveal>
